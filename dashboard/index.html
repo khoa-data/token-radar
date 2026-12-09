@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="dot" aria-hidden="true"></span>Token Radar</a>
+  <nav class="tabs" aria-label="Views">
+    <a href="#/" data-tab="board">Board</a>
+    <a href="#/live" data-tab="live">Token already trades</a>
+    <a href="#/model" data-tab="model">Value model</a>
+  </nav>
+  <p class="stamp" id="stamp"></p>
+</header>
+<main id="view" tabindex="-1" aria-live="polite"></main>
+<footer class="foot">Implied values are this radar's own estimate from DefiLlama's snapshot, not a forecast and not advice. A protocol listed here records no token on DefiLlama; that is not proof it has none.</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
